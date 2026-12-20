@@ -40,6 +40,13 @@
 
 ## 📄 论文
 
+| 水下机器人 | 水下机器人 |
+| :---: | :---: |
+| ![水下机器人泳池测试](auv.gif) | ![水下机器人运动](auv-srm.gif) |
+
+
+
+
 [Tube-based deep Koopman model predictive control for planar trajectory tracking of autonomous underwater vehicles](https://doi.org/10.1080/17445302.2026.2703694) — *Ships and Offshore Structures*, 2026
 
 [AUV path planning in complex underwater environment via an improved multi-strategy artificial lemming algorithm](https://doi.org/10.1016/j.oceaneng.2026.125244) — *Ocean Engineering*, 2026
