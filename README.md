@@ -68,4 +68,11 @@
     
 
 
+
+### 🚗 ROS 2 · 两轮差速导航小车
+
+![ROS 2 两轮差速导航小车](ros2-car.jpg)
+
+[zhangming-wang/amr](https://github.com/zhangming-wang/amr/tree/twoWheel-diffDriver)：基于 ROS 2 Humble 的两轮差速后驱导航小车，结合 ESP32、SLAM Toolbox 与 Nav2。**外部参考，非本人作品。**
+
 <div align="center">Thanks for stopping by! ✨</div>
