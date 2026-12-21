@@ -55,24 +55,4 @@
 
 ---
 
-
-
-一些值得探索的公开项目，整理于此供学习与分享，并非本人作品。
-
-### 无人机 · 轨迹跟踪
-
-  <img src="https://raw.githubusercontent.com/ctu-mrs/mrs_uav_system/ros2/.fig/drone_collage.jpg" alt="无人机仿真与飞行" width="540">
-
-  ROS 2 无人机系统，涵盖控制、状态估计与仿真；其核心组件支持轨迹生成与跟踪。
-
-    
-
-
-
-### 🚗 ROS 2 · 两轮差速导航小车
-
-![ROS 2 两轮差速导航小车](ros2-car.jpg)
-
-[zhangming-wang/amr](https://github.com/zhangming-wang/amr/tree/twoWheel-diffDriver)：基于 ROS 2 Humble 的两轮差速后驱导航小车，结合 ESP32、SLAM Toolbox 与 Nav2。**外部参考，非本人作品。**
-
 <div align="center">Thanks for stopping by! ✨</div>
