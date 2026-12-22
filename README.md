@@ -1,7 +1,7 @@
 <div align="center">
   
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:0E7490,100:22D3EE&amp;height=180&amp;section=header&amp;text=Xu+Yeyang&amp;fontSize=60&amp;fontColor=FFFFFF&amp;animation=fadeIn" alt="Xu Yeyang" width="100%">
-  
+ <p>123456</p>
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=800&amp;color=00B8D9&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Control+%7C+Robotics+%7C+AUV;Explore+%2F+Record+%2F+Share" alt="Control · Robotics · AUV">
   
   **探索 · 记录 · 分享** ✨
